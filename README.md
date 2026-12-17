@@ -1,7 +1,6 @@
-# -An-overview-of-code-of-a-novice-in-C-language
-* These prgramming almost came from 2025.7 to 2025.8 , and absolutely created by a new code learner.
+# 喜闻乐见的品鉴新人粗糙代码集环节
 
-*米斯卡莫斯卡*
+*米斯卡 莫斯卡*
 
 **欢迎来到 ~~一个舍不得删的垃圾堆~~ 一个代码萌新的来时路**
 
